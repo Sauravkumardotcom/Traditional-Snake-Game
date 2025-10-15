@@ -1,0 +1,29 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+
+# Eclipse/IntelliJ/VsCode
+.project
+.classpath
+.idea/
+*.iml
+.vscode/
+
+# Build output
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User files
+*.log
+*.tmp
+
+# OneDrive metadata
+.~lock.*
